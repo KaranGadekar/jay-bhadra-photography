@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jay-bhadra-photography.vercel.app/sitemap.xml
